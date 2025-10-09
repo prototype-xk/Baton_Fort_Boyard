@@ -1,2 +1,3 @@
 ﻿  baton_fort_boyard.cpp
+C:\Users\ebaloche\source\repos\baton_fort_boyard\baton_fort_boyard\baton_fort_boyard.cpp(62): warning C4715: 'difficult' : les chemins de contrôle ne retournent pas tous une valeur
   baton_fort_boyard.vcxproj -> C:\Users\ebaloche\source\repos\baton_fort_boyard\x64\Debug\baton_fort_boyard.exe
