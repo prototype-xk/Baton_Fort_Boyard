@@ -49,7 +49,7 @@ int difficult(int){
     while (verif == true){
         std::cout << "Quelle Difficulte voulez vous choisir ?\n";
         std::cout << "1 = Easy\n";
-        std::cout << "2 = Impossiblen\n";
+        std::cout << "2 = Impossible\n";
         std::cin >> dif;
         if (dif > 2 || dif < 1) {
             std::cout << "Saisie impossible étant hors de l'intervalle\n";
@@ -107,6 +107,8 @@ int main()
                 ordinat = ordi(1);
                 if (bato == 1) {
                     ordinat = 1;
+                    std::cout << "Vous avez gagner \n";
+
                 }
                 if (bato == 2) {
                     ordinat = rdm(1, 2);
@@ -114,6 +116,12 @@ int main()
                 std::cout << "l'ordinateur a enlever " << ordinat << "\n";
                 bato -= joueur;
                 bato -= ordinat;
+                if (ordinat == bato) {
+                    std::cout << "Vous avez gagner";
+                }
+                if (bato == joueur) {
+                    std::cout << "Vous avez perdu \n";
+                }
             }
             else {
                 std::cout << "fin de la partie \n";
